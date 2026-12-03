@@ -1,0 +1,43 @@
+/* Design Tokens — Light & Dark Themes */
+:root {
+  --bg: #f8fafc;
+  --bg-alt: #ffffff;
+  --surface: #ffffff;
+  --surface-soft: #f1f5f9;
+  --primary: #0f3d4c;
+  --primary-dark: #0a2b36;
+  --accent: #0d9488;
+  --accent-hover: #0f766e;
+  --accent-soft: #e6f6f5;
+  --accent-border: #b7e4e0;
+  --ink: #0f172a;
+  --ink-body: #334155;
+  --ink-muted: #64748b;
+  --border: #e2e8f0;
+  --nav-bg: rgba(255, 255, 255, 0.86);
+  --shadow-sm: 0 2px 8px rgba(15, 23, 42, 0.05);
+  --shadow-md: 0 10px 30px rgba(15, 61, 76, 0.08);
+  --shadow-lg: 0 18px 42px rgba(15, 61, 76, 0.14);
+  --radius: 14px;
+}
+
+[data-theme="dark"] {
+  --bg: #07131a;
+  --bg-alt: #0b1c25;
+  --surface: #0e222d;
+  --surface-soft: #132d3b;
+  --primary: #5eead4;
+  --primary-dark: #0a2b36;
+  --accent: #14b8a6;
+  --accent-hover: #2dd4bf;
+  --accent-soft: rgba(20, 184, 166, 0.14);
+  --accent-border: rgba(45, 212, 191, 0.3);
+  --ink: #f8fafc;
+  --ink-body: #cbd5e1;
+  --ink-muted: #94a3b8;
+  --border: #1e3a4a;
+  --nav-bg: rgba(7, 19, 26, 0.86);
+  --shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.25);
+  --shadow-md: 0 10px 30px rgba(0, 0, 0, 0.35);
+  --shadow-lg: 0 18px 42px rgba(0, 0, 0, 0.45);
+}
